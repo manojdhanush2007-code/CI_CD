@@ -7,7 +7,6 @@ def calculate_total(prices):
     return sum(prices)
 
 
-@app.route("/")
 def home():
     return jsonify(message="Welcome to ShopKart")
 
